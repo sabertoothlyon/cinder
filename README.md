@@ -5,3 +5,5 @@ A first-person shooter in one HTML file. Every texture, model, room, sound, and 
 Find the sigil, open the valves, and put out the Warden.
 
 Live: https://sabertoothlyon.github.io/cinder/
+
+Themes: pick Original, Pirate, Vice Sunset, or Vessel Ops from the Theme menu at the top (saved between visits).
